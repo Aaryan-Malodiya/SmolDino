@@ -1,6 +1,0 @@
-{
-  "text_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
-  "vision_model": "facebook/dinov3-vits16plus-pretrain-lvd1689m",
-  "image_token_id": 42,
-  "image_size": 224
-}
