@@ -1,0 +1,31 @@
+SmolDino
+
+Copyright 2026 Aaryan Malodiya
+Original Work
+
+SmolDino is an independently developed lightweight vision-language model project.
+
+Unless otherwise stated, the original project code, architecture integrations, training workflows, and project documentation are licensed under the Apache License, Version 2.0.
+Third-Party Components
+
+This project builds upon or uses the following third-party components:
+
+    DINOv3: Visual feature extraction. Copyright and licensing remain with their respective owners.
+    SmolLM2: Language model component. Copyright and licensing remain with their respective owners.
+
+These components are subject to their respective upstream licences and terms.
+Datasets
+
+The project uses datasets including:
+
+    Flickr8k
+    Flickr30k
+    TextCaps
+    MemeCap
+
+Dataset ownership, copyright, and licensing remain with their respective creators and distributors. Refer to the original dataset sources for their applicable terms.
+Licensing
+
+The original contributions to SmolDino are distributed under the Apache License, Version 2.0. See the LICENSE file for details.
+
+Third-party components and datasets are not relicensed by this notice.
